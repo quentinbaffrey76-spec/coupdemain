@@ -2,28 +2,39 @@
   "config": {
     "nomService": "Coup de Main",
     "prenom": "Quentin",
+    "nomComplet": "",
     "telephone": "07 81 94 10 20",
     "email": "",
     "ville": "Saint-Ouen-du-Breuil",
+    "codePostal": "76890",
+    "departement": "Seine-Maritime",
     "rayon": "20 km",
     "disponibilites": "Le soir après 17 h, le jeudi après-midi et le week-end",
     "tarifTempsEnPlus": "15",
     "siret": "",
+    "titreAccueil": "Vos petits travaux, faits avec soin. Au prix annoncé.",
+    "texteAccueil": "Jardin, nettoyage, déménagement, courses ou garde de vos animaux : je m'occupe de ce que vous n'avez pas le temps de faire, autour de Saint-Ouen-du-Breuil. Vous connaissez le prix avant que je commence.",
+    "presentation": "Je m'appelle Quentin et j'habite à Saint-Ouen-du-Breuil. Sérieux, motivé et pas effrayé par le travail physique, je propose mes services aux particuliers du coin : entretien du jardin, coups de main pour un déménagement, courses, ou garde de vos animaux quand vous partez. Je travaille avec soin, je respecte vos lieux, et je vous annonce toujours le prix avant de commencer.",
+    "photoProfil": "",
+    "googleVerification": "",
+    "adresseSite": "https://quentinbaffrey76-spec.github.io/coupdemain",
     "adresseFormulaire": "https://coupdemain-saint-ouen.netlify.app"
   },
   "deplacement": {
     "q": "Distance depuis Saint-Ouen-du-Breuil",
     "options": [
-      { "texte": "À Saint-Ouen-du-Breuil", "prix": 0, "aChiffrer": false },
-      { "texte": "Moins de 10 km", "prix": 3, "aChiffrer": false },
-      { "texte": "10 à 20 km", "prix": 6, "aChiffrer": false },
-      { "texte": "Plus de 20 km", "prix": 0, "aChiffrer": true }
+      { "texte": "À Saint-Ouen-du-Breuil", "kmMax": 1.5, "prix": 0, "aChiffrer": false },
+      { "texte": "Moins de 10 km", "kmMax": 10, "prix": 3, "aChiffrer": false },
+      { "texte": "10 à 20 km", "kmMax": 20, "prix": 6, "aChiffrer": false },
+      { "texte": "Plus de 20 km", "kmMax": 999, "prix": 0, "aChiffrer": true }
     ]
   },
   "services": [
     {
-      "id": "tonte", "icone": "herbe", "titre": "Tonte de pelouse", "sansDeplacement": false,
+      "id": "tonte", "slug": "tonte-pelouse", "categorie": "jardin", "icone": "herbe", "titre": "Tonte de pelouse", "sansDeplacement": false,
       "texte": "Tonte nette, ramassage de l'herbe et finition des bordures.",
+      "description": "Une pelouse tondue proprement, sans que vous ayez à sortir la tondeuse. Je tonds, je ramasse l'herbe et je soigne les bordures pour un jardin net. Ponctuellement ou régulièrement pendant la saison.",
+      "inclus": ["Tonte de toute la pelouse", "Ramassage de l'herbe coupée", "Finition des bordures", "Herbe laissée en tas ou emmenée, au choix"],
       "questions": [
         { "q": "Surface de pelouse", "multiplie": false, "options": [
           { "texte": "Moins de 200 m²", "prix": 20, "aChiffrer": false },
@@ -36,8 +47,10 @@
       ]
     },
     {
-      "id": "haies", "icone": "ciseaux", "titre": "Taille de haies", "sansDeplacement": false,
+      "id": "haies", "slug": "taille-haies", "categorie": "jardin", "icone": "ciseaux", "titre": "Taille de haies", "sansDeplacement": false,
       "texte": "Haies, arbustes et buissons taillés droit, déchets ramassés.",
+      "description": "Des haies taillées droit et des arbustes remis en forme. Je taille, je ramasse tout ce qui tombe, et je peux emmener les déchets verts à la déchetterie si vous le souhaitez.",
+      "inclus": ["Taille des côtés et du dessus", "Arbustes et buissons remis en forme", "Ramassage complet des branches", "Évacuation en déchetterie en option"],
       "questions": [
         { "q": "Longueur de haie", "multiplie": false, "options": [
           { "texte": "Moins de 10 m", "prix": 30, "aChiffrer": false },
@@ -53,8 +66,10 @@
       ]
     },
     {
-      "id": "karcher", "icone": "gouttes", "titre": "Nettoyage haute pression", "sansDeplacement": false,
+      "id": "karcher", "slug": "nettoyage-haute-pression", "categorie": "nettoyage", "icone": "gouttes", "titre": "Nettoyage haute pression", "sansDeplacement": false,
       "texte": "Terrasses, allées, murets et mobilier de jardin au Kärcher.",
+      "description": "Terrasse verdie, allée noircie, dalles glissantes : un passage au nettoyeur haute pression leur redonne un coup de neuf. Le mobilier de jardin peut être nettoyé en même temps.",
+      "inclus": ["Nettoyage haute pression des surfaces", "Terrasses, allées, dalles, murets", "Mobilier de jardin en option", "Rinçage des abords"],
       "questions": [
         { "q": "Surface à nettoyer", "multiplie": false, "options": [
           { "texte": "Moins de 20 m²", "prix": 40, "aChiffrer": false },
@@ -68,8 +83,10 @@
       ]
     },
     {
-      "id": "desherbage", "icone": "pousse", "titre": "Désherbage", "sansDeplacement": false,
+      "id": "desherbage", "slug": "desherbage", "categorie": "jardin", "icone": "pousse", "titre": "Désherbage", "sansDeplacement": false,
       "texte": "Allées, massifs, gravier et potager débarrassés des mauvaises herbes.",
+      "description": "Je retire les mauvaises herbes de vos allées, massifs, graviers et potager, à la main et à l'outil, racines comprises autant que possible. Pour un extérieur propre, sans produits chimiques.",
+      "inclus": ["Arrachage à la main et à l'outil", "Allées, gravier, massifs, potager", "Ramassage des herbes arrachées", "Sans produits chimiques"],
       "questions": [
         { "q": "Surface à désherber", "multiplie": false, "options": [
           { "texte": "Moins de 20 m²", "prix": 25, "aChiffrer": false },
@@ -79,8 +96,10 @@
       ]
     },
     {
-      "id": "creuser", "icone": "pelle", "titre": "Creuser, bêcher", "sansDeplacement": false,
+      "id": "creuser", "slug": "creuser-becher", "categorie": "jardin", "icone": "pelle", "titre": "Creuser, bêcher", "sansDeplacement": false,
       "texte": "Trous de plantation, petites tranchées, potager retourné.",
+      "description": "Les travaux de jardin qui demandent des bras : trous pour vos plantations, petites tranchées, ou potager à bêcher avant les semis. Je creuse, vous plantez.",
+      "inclus": ["Trous de plantation", "Petites tranchées", "Bêchage du potager", "Terre remise en place proprement"],
       "questions": [
         { "q": "Travail", "multiplie": false, "options": [
           { "texte": "1 à 3 trous de plantation", "prix": 25, "aChiffrer": false },
@@ -91,8 +110,10 @@
       ]
     },
     {
-      "id": "demenagement", "icone": "camion", "titre": "Aide au déménagement", "sansDeplacement": false,
+      "id": "demenagement", "slug": "aide-demenagement", "categorie": "maison", "icone": "camion", "titre": "Aide au déménagement", "sansDeplacement": false,
       "texte": "Porter, charger et décharger meubles et cartons.",
+      "description": "Une paire de bras en plus pour votre déménagement : je porte les meubles et les cartons, je charge et je décharge le camion, étages compris. Vous gagnez du temps et vous ménagez votre dos.",
+      "inclus": ["Port des meubles et des cartons", "Chargement et déchargement", "Escaliers et étages", "Aide au placement dans le nouveau logement"],
       "questions": [
         { "q": "Volume", "multiplie": false, "options": [
           { "texte": "Quelques meubles et cartons", "prix": 40, "aChiffrer": false },
@@ -105,8 +126,10 @@
       ]
     },
     {
-      "id": "meuble", "icone": "canape", "titre": "Déplacer des meubles", "sansDeplacement": false,
+      "id": "meuble", "slug": "deplacer-meubles", "categorie": "maison", "icone": "canape", "titre": "Déplacer des meubles", "sansDeplacement": false,
       "texte": "Réaménager une pièce, monter à l'étage, descendre à la cave.",
+      "description": "Changer une pièce de place, monter une armoire à l'étage, descendre des affaires à la cave : je m'occupe des meubles lourds, avec précaution pour vos sols et vos murs.",
+      "inclus": ["Déplacement des meubles lourds", "Escaliers, cave, grenier", "Précaution pour les sols et les murs", "Remise en place selon vos indications"],
       "questions": [
         { "q": "Nombre de meubles", "multiplie": false, "options": [
           { "texte": "1 meuble", "prix": 15, "aChiffrer": false },
@@ -119,8 +142,10 @@
       ]
     },
     {
-      "id": "rangement", "icone": "carton", "titre": "Rangement, débarras", "sansDeplacement": false,
+      "id": "rangement", "slug": "rangement-debarras", "categorie": "maison", "icone": "carton", "titre": "Rangement, débarras", "sansDeplacement": false,
       "texte": "Garage, cave, grenier ou abri de jardin rangés et vidés.",
+      "description": "Le garage déborde, le grenier est plein, l'abri de jardin est impraticable ? Je trie avec vous, je range, et j'emmène ce qui doit partir à la déchetterie si vous le souhaitez.",
+      "inclus": ["Tri avec vous de ce qu'on garde", "Rangement et remise en ordre", "Balayage de l'espace", "Évacuation en déchetterie en option"],
       "questions": [
         { "q": "Taille", "multiplie": false, "options": [
           { "texte": "Petit (abri, placard)", "prix": 30, "aChiffrer": false },
@@ -133,8 +158,10 @@
       ]
     },
     {
-      "id": "feuilles", "icone": "feuille", "titre": "Feuilles et déchets verts", "sansDeplacement": false,
+      "id": "feuilles", "slug": "ramassage-feuilles", "categorie": "jardin", "icone": "feuille", "titre": "Feuilles et déchets verts", "sansDeplacement": false,
       "texte": "Ramassage des feuilles mortes, branches et restes de taille.",
+      "description": "À l'automne, les feuilles s'accumulent vite. Je ratisse la pelouse, les allées et les massifs, je ramasse les branches tombées, et je mets tout en sacs ou à la déchetterie.",
+      "inclus": ["Ratissage de la pelouse et des allées", "Ramassage des branches tombées", "Mise en sacs", "Évacuation en déchetterie en option"],
       "questions": [
         { "q": "Surface du jardin", "multiplie": false, "options": [
           { "texte": "Moins de 200 m²", "prix": 20, "aChiffrer": false },
@@ -146,8 +173,10 @@
       ]
     },
     {
-      "id": "voiture", "icone": "voiture", "titre": "Lavage de voiture", "sansDeplacement": false,
+      "id": "voiture", "slug": "lavage-voiture", "categorie": "nettoyage", "icone": "voiture", "titre": "Lavage de voiture", "sansDeplacement": false,
       "texte": "Lavage extérieur soigné et aspiration de l'intérieur.",
+      "description": "Votre voiture lavée chez vous, sans passer à la station. Lavage extérieur soigné, jantes comprises, et en option aspiration et nettoyage de l'habitacle.",
+      "inclus": ["Lavage de la carrosserie", "Jantes et vitres", "Aspiration de l'intérieur en option", "Tableau de bord et portières en option"],
       "questions": [
         { "q": "Prestation", "multiplie": false, "options": [
           { "texte": "Extérieur seulement", "prix": 20, "aChiffrer": false },
@@ -156,8 +185,10 @@
       ]
     },
     {
-      "id": "courses", "icone": "sac", "titre": "Courses et commissions", "sansDeplacement": true,
-      "texte": "Je vais chercher vos courses, colis, médicaments ou commandes et je vous les dépose à domicile.",
+      "id": "courses", "slug": "courses-commissions", "categorie": "quotidien", "icone": "sac", "titre": "Courses et commissions", "sansDeplacement": true,
+      "texte": "Je vais chercher vos courses, colis ou commandes et je vous les dépose.",
+      "description": "Plus besoin de vous déplacer : je fais vos courses à partir de votre liste, je récupère vos colis, commandes ou médicaments, et je vous dépose tout à domicile. Pratique pour les personnes âgées ou très occupées.",
+      "inclus": ["Courses à partir de votre liste", "Retrait de colis et de commandes", "Livraison à domicile", "Rangement des courses si vous le souhaitez"],
       "questions": [
         { "q": "Où", "multiplie": false, "options": [
           { "texte": "Commerce du village", "prix": 10, "aChiffrer": false },
@@ -170,8 +201,10 @@
       ]
     },
     {
-      "id": "promenade", "icone": "patte", "titre": "Promenade de chien", "sansDeplacement": false,
-      "texte": "Je viens chercher votre chien et je le promène, en laisse, à votre rythme.",
+      "id": "promenade", "slug": "promenade-chien", "categorie": "animaux", "icone": "patte", "titre": "Promenade de chien", "sansDeplacement": false,
+      "texte": "Je viens chercher votre chien et je le promène, à son rythme.",
+      "description": "Votre chien a besoin de se dépenser et vous manquez de temps ? Je viens le chercher chez vous et je le promène en laisse, 30 minutes ou une heure, une fois ou plusieurs fois dans la semaine.",
+      "inclus": ["Promenade en laisse, à son rythme", "30 minutes ou 1 heure", "Eau fraîche au retour", "Petit compte rendu par message"],
       "questions": [
         { "q": "Durée de la promenade", "multiplie": false, "options": [
           { "texte": "30 minutes", "prix": 10, "aChiffrer": false },
@@ -190,8 +223,10 @@
       ]
     },
     {
-      "id": "garde", "icone": "maison", "titre": "Garde d'animaux à domicile", "sansDeplacement": false,
-      "texte": "Pendant vos absences, je passe nourrir, changer l'eau et la litière, et câliner vos animaux.",
+      "id": "garde", "slug": "garde-animaux", "categorie": "animaux", "icone": "maison", "titre": "Garde d'animaux à domicile", "sansDeplacement": false,
+      "texte": "Pendant vos absences, je passe nourrir et câliner vos animaux.",
+      "description": "Vous partez quelques jours ? Vos animaux restent chez eux, dans leurs habitudes. Je passe les nourrir, changer l'eau et la litière, sortir le chien et leur tenir compagnie. On se rencontre avant pour faire connaissance.",
+      "inclus": ["Repas, eau fraîche, litière", "Sortie du chien à chaque visite", "Câlins et compagnie", "Nouvelles et photos par message"],
       "questions": [
         { "q": "Animaux", "multiplie": false, "options": [
           { "texte": "Chat(s), rongeurs, poissons, poules…", "prix": 12, "aChiffrer": false },
@@ -208,6 +243,22 @@
           { "texte": "Plus d'une semaine", "prix": 0, "aChiffrer": true } ] }
       ]
     }
+  ],
+  "faq": [
+    { "question": "Comment est calculé le prix ?", "reponse": "Je fixe un prix pour la tâche entière, pas à l'heure. Le calculateur vous donne le prix tout de suite selon vos réponses, je vous le confirme, et c'est ce prix-là que vous payez à la fin, peu importe le temps que j'y passe." },
+    { "question": "Et si le travail est bien plus gros que prévu ?", "reponse": "Le prix couvre le travail tel que vous me l'avez décrit. Si sur place le chantier s'avère nettement plus gros (surface plus grande, souches cachées, encombrants en plus…), je m'arrête et je vous préviens avant de continuer. Le temps supplémentaire est alors compté {tarifTempsEnPlus} €/h, uniquement si vous êtes d'accord." },
+    { "question": "Dans quelle zone intervenez-vous ?", "reponse": "À {ville} et dans un rayon d'environ {rayon} : Tôtes, Clères, Pavilly, Montville, Yerville, Barentin et tous les villages autour. Les frais de déplacement sont calculés automatiquement selon votre commune." },
+    { "question": "Quand êtes-vous disponible ?", "reponse": "{disponibilites}. Indiquez-moi le créneau qui vous arrange dans votre demande." },
+    { "question": "Dois-je fournir le matériel ?", "reponse": "Ça dépend du travail. Si vous avez déjà le matériel (tondeuse, taille-haie, nettoyeur haute pression…), je peux l'utiliser. Sinon, précisez-le dans votre demande et on s'organise." },
+    { "question": "Comment se passe la garde de mes animaux ?", "reponse": "Je passe chez vous pour nourrir, changer l'eau et la litière, jouer et sortir le chien, une ou plusieurs fois selon vos besoins. On se rencontre avant la première garde pour que je fasse connaissance avec vos animaux." },
+    { "question": "Comment se passe le paiement ?", "reponse": "Vous payez une fois le travail terminé et validé ensemble, en espèces, par virement ou par application de paiement. Rien n'est demandé à l'avance." }
+  ],
+  "creneaux": [
+    "Dès que possible",
+    "Un soir de semaine (après 17 h)",
+    "Le jeudi après-midi",
+    "Le week-end",
+    "À une date précise (je la note dans le message)"
   ],
   "realisations": [],
   "avis": [],

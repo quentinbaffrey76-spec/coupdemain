@@ -1,5 +1,6 @@
 # Configuration de l'espace admin (Pages CMS : https://app.pagescms.org)
 # Ce fichier dit à l'admin quels champs de contenu.json afficher et comment.
+# Après chaque « Save », GitHub refabrique le site tout seul (1 à 2 minutes).
 
 media:
   input: photos
@@ -17,13 +18,22 @@ content:
         fields:
           - { name: nomService, label: Nom du service, type: string, required: true }
           - { name: prenom, label: Prénom, type: string, required: true }
+          - { name: nomComplet, label: "Prénom + nom (affiché seulement dans les mentions légales ; vide = prénom seul)", type: string }
           - { name: telephone, label: Téléphone, type: string, required: true }
           - { name: email, label: "E-mail (laisser vide pour ne pas l'afficher)", type: string }
           - { name: ville, label: Ville, type: string, required: true }
+          - { name: codePostal, label: Code postal, type: string }
+          - { name: departement, label: Département, type: string }
           - { name: rayon, label: "Rayon d'intervention (ex. 20 km)", type: string }
           - { name: disponibilites, label: Mes disponibilités, type: string }
           - { name: tarifTempsEnPlus, label: "Tarif du temps en plus (€/h), si le travail est bien plus gros que prévu", type: string }
           - { name: siret, label: "N° SIRET (quand tu seras micro-entrepreneur)", type: string }
+          - { name: titreAccueil, label: "Grand titre de la page d'accueil", type: string }
+          - { name: texteAccueil, label: "Texte sous le grand titre", type: text }
+          - { name: presentation, label: "Ma présentation (rubrique « Qui suis-je »)", type: text }
+          - { name: photoProfil, label: "Ma photo (rubrique « Qui suis-je », vide = initiale)", type: image }
+          - { name: googleVerification, label: "Code de vérification Google Search Console (balise meta)", type: string }
+          - { name: adresseSite, label: "Adresse du site (ne pas toucher sauf nouveau nom de domaine)", type: string }
           - { name: adresseFormulaire, label: "Adresse qui reçoit les demandes (ne pas toucher)", type: string, readonly: true }
 
       - name: deplacement
@@ -32,11 +42,12 @@ content:
         fields:
           - { name: q, label: Question posée au client, type: string }
           - name: options
-            label: Réponses possibles
+            label: Réponses possibles (de la plus proche à la plus loin)
             type: object
             list: true
             fields:
               - { name: texte, label: Réponse, type: string }
+              - { name: kmMax, label: "Jusqu'à combien de km (sert à choisir tout seul selon la commune)", type: number }
               - { name: prix, label: "Prix en plus (€)", type: number }
               - { name: aChiffrer, label: "À chiffrer (c'est moi qui donne le prix)", type: boolean }
 
@@ -49,13 +60,21 @@ content:
             summary: "{titre}"
         fields:
           - { name: titre, label: Nom du service, type: string, required: true }
-          - { name: texte, label: Description courte, type: text }
+          - { name: texte, label: "Description courte (cartes)", type: text }
+          - { name: description, label: "Description longue (page du service, bon pour Google)", type: text }
+          - { name: inclus, label: "Ce qui est compris (une ligne par élément)", type: string, list: true }
+          - name: categorie
+            label: Catégorie
+            type: select
+            options:
+              values: [jardin, nettoyage, maison, animaux, quotidien]
           - name: icone
             label: Icône
             type: select
             options:
               values: [herbe, ciseaux, gouttes, pousse, pelle, camion, canape, carton, feuille, voiture, sac, patte, maison, bulle]
           - { name: id, label: "Identifiant (en minuscules, sans espace)", type: string, required: true }
+          - { name: slug, label: "Adresse de la page (ex. tonte-pelouse ; ne plus changer une fois en ligne)", type: string }
           - { name: sansDeplacement, label: "Sans frais de déplacement", type: boolean }
           - name: questions
             label: Questions du calculateur
@@ -76,6 +95,19 @@ content:
                   - { name: prix, label: "Prix (€) — ou le multiplicateur si la question multiplie", type: number }
                   - { name: aChiffrer, label: "À chiffrer (c'est moi qui donne le prix)", type: boolean }
 
+      - name: faq
+        label: Questions fréquentes
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{question}"
+        fields:
+          - { name: question, label: Question, type: string }
+          - { name: reponse, label: "Réponse ({ville}, {rayon}, {disponibilites}, {tarifTempsEnPlus} sont remplacés tout seuls)", type: text }
+
+      - { name: creneaux, label: "Créneaux proposés dans le formulaire", type: string, list: true }
+
       - name: realisations
         label: Photos avant / après
         type: object
@@ -93,5 +125,3 @@ content:
           - { name: texte, label: Avis, type: text }
           - { name: nom, label: "Nom (ex. Mme Dupont)", type: string }
           - { name: lieu, label: Ville, type: string }
-
-      - { name: photoAccueil, label: "Photo d'accueil (vide = illustration)", type: image }
