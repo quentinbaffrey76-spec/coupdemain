@@ -1,0 +1,215 @@
+{
+  "config": {
+    "nomService": "Coup de Main",
+    "prenom": "Quentin",
+    "telephone": "07 81 94 10 20",
+    "email": "",
+    "ville": "Saint-Ouen-du-Breuil",
+    "rayon": "20 km",
+    "disponibilites": "Le soir après 17 h, le jeudi après-midi et le week-end",
+    "tarifTempsEnPlus": "15",
+    "siret": "",
+    "adresseFormulaire": "https://coupdemain-saint-ouen.netlify.app"
+  },
+  "deplacement": {
+    "q": "Distance depuis Saint-Ouen-du-Breuil",
+    "options": [
+      { "texte": "À Saint-Ouen-du-Breuil", "prix": 0, "aChiffrer": false },
+      { "texte": "Moins de 10 km", "prix": 3, "aChiffrer": false },
+      { "texte": "10 à 20 km", "prix": 6, "aChiffrer": false },
+      { "texte": "Plus de 20 km", "prix": 0, "aChiffrer": true }
+    ]
+  },
+  "services": [
+    {
+      "id": "tonte", "icone": "herbe", "titre": "Tonte de pelouse", "sansDeplacement": false,
+      "texte": "Tonte nette, ramassage de l'herbe et finition des bordures.",
+      "questions": [
+        { "q": "Surface de pelouse", "multiplie": false, "options": [
+          { "texte": "Moins de 200 m²", "prix": 20, "aChiffrer": false },
+          { "texte": "200 à 500 m²", "prix": 40, "aChiffrer": false },
+          { "texte": "500 à 1 000 m²", "prix": 70, "aChiffrer": false },
+          { "texte": "Plus de 1 000 m²", "prix": 0, "aChiffrer": true } ] },
+        { "q": "État de l'herbe", "multiplie": false, "options": [
+          { "texte": "Tondue régulièrement", "prix": 0, "aChiffrer": false },
+          { "texte": "Très haute (pas tondue depuis longtemps)", "prix": 20, "aChiffrer": false } ] }
+      ]
+    },
+    {
+      "id": "haies", "icone": "ciseaux", "titre": "Taille de haies", "sansDeplacement": false,
+      "texte": "Haies, arbustes et buissons taillés droit, déchets ramassés.",
+      "questions": [
+        { "q": "Longueur de haie", "multiplie": false, "options": [
+          { "texte": "Moins de 10 m", "prix": 30, "aChiffrer": false },
+          { "texte": "10 à 20 m", "prix": 60, "aChiffrer": false },
+          { "texte": "20 à 40 m", "prix": 110, "aChiffrer": false },
+          { "texte": "Plus de 40 m", "prix": 0, "aChiffrer": true } ] },
+        { "q": "Hauteur", "multiplie": false, "options": [
+          { "texte": "Moins de 2 m", "prix": 0, "aChiffrer": false },
+          { "texte": "Plus de 2 m", "prix": 0, "aChiffrer": true } ] },
+        { "q": "Déchets verts", "multiplie": false, "options": [
+          { "texte": "Laissés en tas sur place", "prix": 0, "aChiffrer": false },
+          { "texte": "Emmenés à la déchetterie", "prix": 20, "aChiffrer": false } ] }
+      ]
+    },
+    {
+      "id": "karcher", "icone": "gouttes", "titre": "Nettoyage haute pression", "sansDeplacement": false,
+      "texte": "Terrasses, allées, murets et mobilier de jardin au Kärcher.",
+      "questions": [
+        { "q": "Surface à nettoyer", "multiplie": false, "options": [
+          { "texte": "Moins de 20 m²", "prix": 40, "aChiffrer": false },
+          { "texte": "20 à 50 m²", "prix": 70, "aChiffrer": false },
+          { "texte": "50 à 100 m²", "prix": 120, "aChiffrer": false },
+          { "texte": "Plus de 100 m²", "prix": 0, "aChiffrer": true } ] },
+        { "q": "Quoi", "multiplie": false, "options": [
+          { "texte": "Terrasse, allée, dalles", "prix": 0, "aChiffrer": false },
+          { "texte": "Avec le mobilier de jardin en plus", "prix": 15, "aChiffrer": false },
+          { "texte": "Mur ou façade", "prix": 0, "aChiffrer": true } ] }
+      ]
+    },
+    {
+      "id": "desherbage", "icone": "pousse", "titre": "Désherbage", "sansDeplacement": false,
+      "texte": "Allées, massifs, gravier et potager débarrassés des mauvaises herbes.",
+      "questions": [
+        { "q": "Surface à désherber", "multiplie": false, "options": [
+          { "texte": "Moins de 20 m²", "prix": 25, "aChiffrer": false },
+          { "texte": "20 à 50 m²", "prix": 45, "aChiffrer": false },
+          { "texte": "50 à 100 m²", "prix": 80, "aChiffrer": false },
+          { "texte": "Plus de 100 m²", "prix": 0, "aChiffrer": true } ] }
+      ]
+    },
+    {
+      "id": "creuser", "icone": "pelle", "titre": "Creuser, bêcher", "sansDeplacement": false,
+      "texte": "Trous de plantation, petites tranchées, potager retourné.",
+      "questions": [
+        { "q": "Travail", "multiplie": false, "options": [
+          { "texte": "1 à 3 trous de plantation", "prix": 25, "aChiffrer": false },
+          { "texte": "4 à 10 trous de plantation", "prix": 60, "aChiffrer": false },
+          { "texte": "Tranchée de moins de 5 m", "prix": 50, "aChiffrer": false },
+          { "texte": "Bêcher un potager de moins de 30 m²", "prix": 45, "aChiffrer": false },
+          { "texte": "Autre chose", "prix": 0, "aChiffrer": true } ] }
+      ]
+    },
+    {
+      "id": "demenagement", "icone": "camion", "titre": "Aide au déménagement", "sansDeplacement": false,
+      "texte": "Porter, charger et décharger meubles et cartons.",
+      "questions": [
+        { "q": "Volume", "multiplie": false, "options": [
+          { "texte": "Quelques meubles et cartons", "prix": 40, "aChiffrer": false },
+          { "texte": "Studio ou T1", "prix": 80, "aChiffrer": false },
+          { "texte": "Appartement T2 / T3", "prix": 150, "aChiffrer": false },
+          { "texte": "Maison ou plus grand", "prix": 0, "aChiffrer": true } ] },
+        { "q": "Étages sans ascenseur", "multiplie": false, "options": [
+          { "texte": "Non, plain-pied ou ascenseur", "prix": 0, "aChiffrer": false },
+          { "texte": "Oui", "prix": 30, "aChiffrer": false } ] }
+      ]
+    },
+    {
+      "id": "meuble", "icone": "canape", "titre": "Déplacer des meubles", "sansDeplacement": false,
+      "texte": "Réaménager une pièce, monter à l'étage, descendre à la cave.",
+      "questions": [
+        { "q": "Nombre de meubles", "multiplie": false, "options": [
+          { "texte": "1 meuble", "prix": 15, "aChiffrer": false },
+          { "texte": "2 ou 3 meubles", "prix": 30, "aChiffrer": false },
+          { "texte": "4 à 6 meubles", "prix": 50, "aChiffrer": false },
+          { "texte": "Plus de 6", "prix": 0, "aChiffrer": true } ] },
+        { "q": "Escaliers", "multiplie": false, "options": [
+          { "texte": "Non, même étage", "prix": 0, "aChiffrer": false },
+          { "texte": "Oui", "prix": 10, "aChiffrer": false } ] }
+      ]
+    },
+    {
+      "id": "rangement", "icone": "carton", "titre": "Rangement, débarras", "sansDeplacement": false,
+      "texte": "Garage, cave, grenier ou abri de jardin rangés et vidés.",
+      "questions": [
+        { "q": "Taille", "multiplie": false, "options": [
+          { "texte": "Petit (abri, placard)", "prix": 30, "aChiffrer": false },
+          { "texte": "Moyen (cave, garage 1 voiture)", "prix": 60, "aChiffrer": false },
+          { "texte": "Grand (grenier, grand garage)", "prix": 110, "aChiffrer": false },
+          { "texte": "Maison entière", "prix": 0, "aChiffrer": true } ] },
+        { "q": "Évacuation à la déchetterie", "multiplie": false, "options": [
+          { "texte": "Non", "prix": 0, "aChiffrer": false },
+          { "texte": "Oui", "prix": 25, "aChiffrer": false } ] }
+      ]
+    },
+    {
+      "id": "feuilles", "icone": "feuille", "titre": "Feuilles et déchets verts", "sansDeplacement": false,
+      "texte": "Ramassage des feuilles mortes, branches et restes de taille.",
+      "questions": [
+        { "q": "Surface du jardin", "multiplie": false, "options": [
+          { "texte": "Moins de 200 m²", "prix": 20, "aChiffrer": false },
+          { "texte": "200 à 500 m²", "prix": 40, "aChiffrer": false },
+          { "texte": "Plus de 500 m²", "prix": 0, "aChiffrer": true } ] },
+        { "q": "Déchets verts", "multiplie": false, "options": [
+          { "texte": "Mis en sacs sur place", "prix": 0, "aChiffrer": false },
+          { "texte": "Emmenés à la déchetterie", "prix": 20, "aChiffrer": false } ] }
+      ]
+    },
+    {
+      "id": "voiture", "icone": "voiture", "titre": "Lavage de voiture", "sansDeplacement": false,
+      "texte": "Lavage extérieur soigné et aspiration de l'intérieur.",
+      "questions": [
+        { "q": "Prestation", "multiplie": false, "options": [
+          { "texte": "Extérieur seulement", "prix": 20, "aChiffrer": false },
+          { "texte": "Extérieur + intérieur", "prix": 35, "aChiffrer": false },
+          { "texte": "Utilitaire ou camping-car", "prix": 0, "aChiffrer": true } ] }
+      ]
+    },
+    {
+      "id": "courses", "icone": "sac", "titre": "Courses et commissions", "sansDeplacement": true,
+      "texte": "Je vais chercher vos courses, colis, médicaments ou commandes et je vous les dépose à domicile.",
+      "questions": [
+        { "q": "Où", "multiplie": false, "options": [
+          { "texte": "Commerce du village", "prix": 10, "aChiffrer": false },
+          { "texte": "Magasin à moins de 10 km", "prix": 15, "aChiffrer": false },
+          { "texte": "Magasin à 10 à 20 km", "prix": 20, "aChiffrer": false },
+          { "texte": "Plus loin", "prix": 0, "aChiffrer": true } ] },
+        { "q": "Volume", "multiplie": false, "options": [
+          { "texte": "Quelques sacs", "prix": 0, "aChiffrer": false },
+          { "texte": "Gros chariot (plus de 10 sacs)", "prix": 5, "aChiffrer": false } ] }
+      ]
+    },
+    {
+      "id": "promenade", "icone": "patte", "titre": "Promenade de chien", "sansDeplacement": false,
+      "texte": "Je viens chercher votre chien et je le promène, en laisse, à votre rythme.",
+      "questions": [
+        { "q": "Durée de la promenade", "multiplie": false, "options": [
+          { "texte": "30 minutes", "prix": 10, "aChiffrer": false },
+          { "texte": "1 heure", "prix": 15, "aChiffrer": false } ] },
+        { "q": "Nombre de chiens", "multiplie": false, "options": [
+          { "texte": "1 chien", "prix": 0, "aChiffrer": false },
+          { "texte": "2 chiens", "prix": 5, "aChiffrer": false },
+          { "texte": "3 chiens ou plus", "prix": 0, "aChiffrer": true } ] },
+        { "q": "Nombre de promenades", "multiplie": true, "options": [
+          { "texte": "1 promenade", "prix": 1, "aChiffrer": false },
+          { "texte": "2 promenades", "prix": 2, "aChiffrer": false },
+          { "texte": "3 promenades", "prix": 3, "aChiffrer": false },
+          { "texte": "4 promenades", "prix": 4, "aChiffrer": false },
+          { "texte": "5 promenades", "prix": 5, "aChiffrer": false },
+          { "texte": "Toutes les semaines (régulier)", "prix": 0, "aChiffrer": true } ] }
+      ]
+    },
+    {
+      "id": "garde", "icone": "maison", "titre": "Garde d'animaux à domicile", "sansDeplacement": false,
+      "texte": "Pendant vos absences, je passe nourrir, changer l'eau et la litière, et câliner vos animaux.",
+      "questions": [
+        { "q": "Animaux", "multiplie": false, "options": [
+          { "texte": "Chat(s), rongeurs, poissons, poules…", "prix": 12, "aChiffrer": false },
+          { "texte": "Chien (avec une sortie à chaque visite)", "prix": 16, "aChiffrer": false },
+          { "texte": "Chevaux ou grosse ferme", "prix": 0, "aChiffrer": true } ] },
+        { "q": "Nombre de visites", "multiplie": true, "options": [
+          { "texte": "1 visite", "prix": 1, "aChiffrer": false },
+          { "texte": "2 visites", "prix": 2, "aChiffrer": false },
+          { "texte": "3 visites", "prix": 3, "aChiffrer": false },
+          { "texte": "4 visites", "prix": 4, "aChiffrer": false },
+          { "texte": "5 visites", "prix": 5, "aChiffrer": false },
+          { "texte": "6 visites", "prix": 6, "aChiffrer": false },
+          { "texte": "7 visites (une semaine)", "prix": 7, "aChiffrer": false },
+          { "texte": "Plus d'une semaine", "prix": 0, "aChiffrer": true } ] }
+      ]
+    }
+  ],
+  "realisations": [],
+  "avis": [],
+  "photoAccueil": ""
+}

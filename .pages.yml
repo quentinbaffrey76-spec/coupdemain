@@ -1,0 +1,97 @@
+# Configuration de l'espace admin (Pages CMS : https://app.pagescms.org)
+# Ce fichier dit à l'admin quels champs de contenu.json afficher et comment.
+
+media:
+  input: photos
+  output: photos
+
+content:
+  - name: contenu
+    label: Mon site
+    type: file
+    path: contenu.json
+    fields:
+      - name: config
+        label: Mes infos
+        type: object
+        fields:
+          - { name: nomService, label: Nom du service, type: string, required: true }
+          - { name: prenom, label: Prénom, type: string, required: true }
+          - { name: telephone, label: Téléphone, type: string, required: true }
+          - { name: email, label: "E-mail (laisser vide pour ne pas l'afficher)", type: string }
+          - { name: ville, label: Ville, type: string, required: true }
+          - { name: rayon, label: "Rayon d'intervention (ex. 20 km)", type: string }
+          - { name: disponibilites, label: Mes disponibilités, type: string }
+          - { name: tarifTempsEnPlus, label: "Tarif du temps en plus (€/h), si le travail est bien plus gros que prévu", type: string }
+          - { name: siret, label: "N° SIRET (quand tu seras micro-entrepreneur)", type: string }
+          - { name: adresseFormulaire, label: "Adresse qui reçoit les demandes (ne pas toucher)", type: string, readonly: true }
+
+      - name: deplacement
+        label: Frais de déplacement (ajoutés à tous les services sauf ceux cochés « sans déplacement »)
+        type: object
+        fields:
+          - { name: q, label: Question posée au client, type: string }
+          - name: options
+            label: Réponses possibles
+            type: object
+            list: true
+            fields:
+              - { name: texte, label: Réponse, type: string }
+              - { name: prix, label: "Prix en plus (€)", type: number }
+              - { name: aChiffrer, label: "À chiffrer (c'est moi qui donne le prix)", type: boolean }
+
+      - name: services
+        label: Mes services et mes prix
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{titre}"
+        fields:
+          - { name: titre, label: Nom du service, type: string, required: true }
+          - { name: texte, label: Description courte, type: text }
+          - name: icone
+            label: Icône
+            type: select
+            options:
+              values: [herbe, ciseaux, gouttes, pousse, pelle, camion, canape, carton, feuille, voiture, sac, patte, maison, bulle]
+          - { name: id, label: "Identifiant (en minuscules, sans espace)", type: string, required: true }
+          - { name: sansDeplacement, label: "Sans frais de déplacement", type: boolean }
+          - name: questions
+            label: Questions du calculateur
+            type: object
+            list:
+              collapsible:
+                collapsed: true
+                summary: "{q}"
+            fields:
+              - { name: q, label: Question, type: string }
+              - { name: multiplie, label: "Multiplie le prix (ex. nombre de visites : 1, 2, 3…)", type: boolean }
+              - name: options
+                label: Réponses possibles
+                type: object
+                list: true
+                fields:
+                  - { name: texte, label: Réponse, type: string }
+                  - { name: prix, label: "Prix (€) — ou le multiplicateur si la question multiplie", type: number }
+                  - { name: aChiffrer, label: "À chiffrer (c'est moi qui donne le prix)", type: boolean }
+
+      - name: realisations
+        label: Photos avant / après
+        type: object
+        list: true
+        fields:
+          - { name: titre, label: Légende, type: string }
+          - { name: avant, label: Photo avant, type: image }
+          - { name: apres, label: Photo après, type: image }
+
+      - name: avis
+        label: Avis de vrais clients (avec leur accord)
+        type: object
+        list: true
+        fields:
+          - { name: texte, label: Avis, type: text }
+          - { name: nom, label: "Nom (ex. Mme Dupont)", type: string }
+          - { name: lieu, label: Ville, type: string }
+
+      - { name: photoAccueil, label: "Photo d'accueil (vide = illustration)", type: image }

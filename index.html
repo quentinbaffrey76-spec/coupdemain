@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://coupdemain-saint-ouen.netlify.app; form-action 'self' https://coupdemain-saint-ouen.netlify.app; base-uri 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Coup de Main · Jardin, nettoyage et petits travaux</title>
+<meta name="description" content="Tonte, taille de haies, nettoyage haute pression, désherbage, aide au déménagement, courses, garde et promenade d'animaux… à Saint-Ouen-du-Breuil et alentours. Un coup de main fiable, avec un prix fixe annoncé avant de commencer.">
+<meta property="og:title" content="Coup de Main · Jardin, nettoyage et petits travaux">
+<meta property="og:description" content="Un coup de main fiable, au prix annoncé. Devis gratuit.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#1f3d2b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%231f3d2b'/%3E%3Cpath d='M10 22c0-7 5-11 13-12-1 8-5 13-12 13' fill='%23e3a948'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500;1,9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+
+<!-- Icônes -->
+<svg width="0" height="0" class="sprite" aria-hidden="true">
+  <symbol id="i-patte" viewBox="0 0 24 24"><circle cx="11" cy="4" r="2"/><circle cx="18" cy="8" r="2"/><circle cx="20" cy="16" r="2"/><path d="M9 10a5 5 0 0 1 5 5v3.5a3.5 3.5 0 0 1-6.84 1.05Q6.52 17.48 4.46 16.84A3.5 3.5 0 0 1 5.5 10Z"/></symbol>
+  <symbol id="i-maison" viewBox="0 0 24 24"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .71-1.53l7-6a2 2 0 0 1 2.58 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></symbol>
+  <symbol id="i-herbe" viewBox="0 0 24 24"><path d="M2 21h20"/><path d="M5 21c0-4 .6-7.5 2.5-10"/><path d="M9.5 21c0-5.5.4-10 2.5-14"/><path d="M14.5 21c0-5.5-.4-10-2.5-14"/><path d="M19 21c0-4-.6-7.5-2.5-10"/></symbol>
+  <symbol id="i-ciseaux" viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><path d="M8.12 8.12 12 12"/><path d="M20 4 8.12 15.88"/><circle cx="6" cy="18" r="3"/><path d="M14.8 14.8 20 20"/></symbol>
+  <symbol id="i-gouttes" viewBox="0 0 24 24"><path d="M7 16.3c2.2 0 4-1.83 4-4.05 0-1.16-.57-2.26-1.71-3.19S7.29 6.75 7 5.3c-.29 1.45-1.14 2.84-2.29 3.76S3 11.1 3 12.25c0 2.22 1.8 4.05 4 4.05z"/><path d="M12.56 6.6A10.97 10.97 0 0 0 14 3.02c.5 2.5 2 4.9 4 6.5s3 3.5 3 5.5a6.98 6.98 0 0 1-11.91 4.97"/></symbol>
+  <symbol id="i-pousse" viewBox="0 0 24 24"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></symbol>
+  <symbol id="i-pelle" viewBox="0 0 24 24"><path d="M2 22v-5l5-5 5 5-5 5z"/><path d="M9.5 14.5 16 8"/><path d="m17 2 5 5-.5.5a3.53 3.53 0 0 1-5 0a3.53 3.53 0 0 1 0-5L17 2"/></symbol>
+  <symbol id="i-camion" viewBox="0 0 24 24"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/><path d="M15 18H9"/><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.62l-3.48-4.35A1 1 0 0 0 17.52 8H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></symbol>
+  <symbol id="i-canape" viewBox="0 0 24 24"><path d="M20 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v3"/><path d="M2 16a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-5a2 2 0 0 0-4 0v1.5a.5.5 0 0 1-.5.5h-11a.5.5 0 0 1-.5-.5V11a2 2 0 0 0-4 0z"/><path d="M4 18v2"/><path d="M20 18v2"/></symbol>
+  <symbol id="i-carton" viewBox="0 0 24 24"><rect width="20" height="5" x="2" y="3" rx="1"/><path d="M4 8v11a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8"/><path d="M10 12h4"/></symbol>
+  <symbol id="i-feuille" viewBox="0 0 24 24"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></symbol>
+  <symbol id="i-voiture" viewBox="0 0 24 24"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><path d="M9 17h6"/><circle cx="17" cy="17" r="2"/></symbol>
+  <symbol id="i-sac" viewBox="0 0 24 24"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></symbol>
+  <symbol id="i-bulle" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></symbol>
+  <symbol id="i-tel" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol>
+  <symbol id="i-sms" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M8 9h8"/><path d="M8 13h5"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+  <symbol id="i-fleche" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14"/><path d="M5 12h14"/></symbol>
+  <symbol id="i-lieu" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="i-horloge" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+  <symbol id="i-etiquette" viewBox="0 0 24 24"><path d="M12.59 2.59A2 2 0 0 0 11.17 2H4a2 2 0 0 0-2 2v7.17a2 2 0 0 0 .59 1.42l8.7 8.7a2.43 2.43 0 0 0 3.42 0l6.58-6.58a2.43 2.43 0 0 0 0-3.42z"/><circle cx="7.5" cy="7.5" r="1"/></symbol>
+  <symbol id="i-eclair" viewBox="0 0 24 24"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"/></symbol>
+  <symbol id="i-etincelle" viewBox="0 0 24 24"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3Z"/></symbol>
+  <symbol id="i-bouclier" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></symbol>
+  <symbol id="i-calendrier" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/></symbol>
+</svg>
+
+<header id="entete">
+  <div class="conteneur nav">
+    <a href="#" class="logo" aria-label="Accueil">
+      <span class="logo-marque"><svg viewBox="0 0 24 24"><path d="M6 19c0-7.5 5-12 14-13-1 9-5.5 14-13 14" fill="#e3a948"/><path d="M5 20c2.5-4 5.5-7 9-9" stroke="#1f3d2b" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg></span>
+      <span data-config="nomService"></span>
+    </a>
+    <ul class="nav-liens">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#prix">Prix fixe</a></li>
+      <li><a href="#engagements">Engagements</a></li>
+      <li><a href="#faq">Questions</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="#" class="nav-tel" data-lien="tel"><svg class="ico"><use href="#i-tel"/></svg><span data-config="telephone"></span></a>
+      <a href="#contact" class="btn btn-primaire">Demander mon prix</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- ACCUEIL -->
+  <div class="hero">
+    <div class="conteneur hero-grille">
+      <div>
+        <div class="dispo apparait"><span class="point"></span><span>Disponible à <span data-config="ville"></span> et alentours</span></div>
+        <h1 class="apparait">Un coup de main fiable, <em>au prix annoncé.</em></h1>
+        <p class="intro apparait">
+          Tonte, haies, nettoyage haute pression, déménagement, courses, garde d'animaux…
+          Je m'occupe des travaux que vous n'avez pas le temps de faire, avec un
+          <strong>prix fixe donné avant de commencer</strong>.
+        </p>
+        <div class="hero-boutons apparait">
+          <a href="#contact" class="btn btn-primaire">Demander mon prix <svg class="ico fleche"><use href="#i-fleche"/></svg></a>
+          <a href="#services" class="btn btn-ligne">Voir les services</a>
+        </div>
+        <div class="garanties apparait">
+          <span><svg class="ico"><use href="#i-check"/></svg>Devis gratuit</span>
+          <span><svg class="ico"><use href="#i-check"/></svg>Prix fixe, pas à l'heure</span>
+          <span><svg class="ico"><use href="#i-check"/></svg>Soirs et week-ends</span>
+        </div>
+      </div>
+
+      <div class="hero-visuel apparait">
+        <div class="scene" id="scene">
+          <svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration d'un jardin entretenu">
+            <defs>
+              <linearGradient id="ciel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4e6c4"/><stop offset="1" stop-color="#eef0e2"/></linearGradient>
+              <pattern id="rayures" width="64" height="64" patternUnits="userSpaceOnUse" patternTransform="rotate(-28)"><rect width="64" height="64" fill="#4a8556"/><rect width="32" height="64" fill="#5a9864"/></pattern>
+              <radialGradient id="halo"><stop offset="0" stop-color="#f3c46b" stop-opacity=".55"/><stop offset="1" stop-color="#f3c46b" stop-opacity="0"/></radialGradient>
+            </defs>
+            <rect width="400" height="500" fill="url(#ciel)"/>
+            <circle cx="292" cy="118" r="110" fill="url(#halo)"/>
+            <circle cx="292" cy="118" r="42" fill="#e9ad4c"/>
+            <path d="M0 238 C70 196 140 214 210 228 S340 206 400 222 V500 H0Z" fill="#a9c79a"/>
+            <path d="M0 262 C90 238 170 252 250 258 S360 244 400 252 V500 H0Z" fill="#7fae7c"/>
+            <!-- arbre -->
+            <rect x="76" y="210" width="10" height="70" rx="4" fill="#5b4632"/>
+            <circle cx="81" cy="196" r="38" fill="#2f5a3a"/>
+            <circle cx="60" cy="214" r="24" fill="#2f5a3a"/>
+            <circle cx="104" cy="212" r="26" fill="#2f5a3a"/>
+            <circle cx="70" cy="186" r="16" fill="#3b6c47"/>
+            <!-- haie taillée -->
+            <rect x="150" y="248" width="270" height="44" rx="14" fill="#2b5235"/>
+            <rect x="150" y="248" width="270" height="10" rx="5" fill="#376443"/>
+            <!-- pelouse rayée -->
+            <path d="M0 296 C120 280 280 280 400 294 V500 H0Z" fill="url(#rayures)"/>
+            <!-- allée -->
+            <path d="M178 500 C196 420 214 360 232 298 L252 298 C246 360 250 420 270 500Z" fill="#e8dfc9"/>
+            <path d="M178 500 C196 420 214 360 232 298 L236 298 C220 360 204 420 190 500Z" fill="#d9ceb4"/>
+            <!-- massif -->
+            <ellipse cx="338" cy="370" rx="44" ry="18" fill="#3a6a45"/>
+            <circle cx="322" cy="360" r="6" fill="#e9ad4c"/><circle cx="342" cy="354" r="6" fill="#f1ede1"/><circle cx="358" cy="364" r="6" fill="#e9ad4c"/>
+          </svg>
+        </div>
+        <div class="flottant haut">
+          <div class="rond"><svg class="ico"><use href="#i-etiquette"/></svg></div>
+          <div><strong>Prix fixe</strong><small>annoncé avant de commencer</small></div>
+        </div>
+        <div class="flottant bas">
+          <div class="rond"><svg class="ico"><use href="#i-herbe"/></svg></div>
+          <div><small>Tonte de pelouse</small><span class="prix-gros">dès <span data-prix="tonte"></span> €</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- BANDEAU -->
+  <div class="bandeau" aria-hidden="true"><div class="bandeau-piste" id="bandeau"></div></div>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <div class="conteneur">
+      <div class="entete-section apparait">
+        <div>
+          <div class="surtitre">Services</div>
+          <h2>Dehors comme dedans, <em>je m'en occupe.</em></h2>
+        </div>
+        <p>Chaque prestation a un prix de départ clair. Le prix final dépend de la taille du travail, et vous le connaissez avant que je commence.</p>
+      </div>
+      <div class="services" id="liste-services"></div>
+    </div>
+  </section>
+
+  <!-- PRIX FIXE -->
+  <section id="prix" class="prix-fixe">
+    <div class="conteneur">
+      <div class="apparait">
+        <div class="surtitre">Prix fixe</div>
+        <h2>Un prix par tâche. <em>Jamais à l'heure.</em></h2>
+        <p class="texte">Vous savez exactement ce que vous allez payer avant que je commence. Pas de compteur qui tourne : le prix est fixé pour le travail décrit, point.</p>
+        <a href="#contact" class="btn btn-ocre">Obtenir mon prix gratuit <svg class="ico fleche"><use href="#i-fleche"/></svg></a>
+        <p class="petite-note">Seule exception : si le travail se révèle bien plus gros que ce qui était prévu (surface plus grande, gros imprévu…), je vous préviens <strong>avant</strong> de continuer. Le temps en plus est alors compté <span data-config="tarifTempsEnPlus"></span> €/h, uniquement avec votre accord.</p>
+      </div>
+      <ol class="etapes">
+        <li class="etape apparait"><span class="num">01</span><div><h3>Vous calculez votre prix</h3><p>Avec le calculateur en bas de la page, en quelques secondes. Ou par message, appel ou WhatsApp.</p></div></li>
+        <li class="etape apparait"><span class="num">02</span><div><h3>Je confirme le prix fixe</h3><p>Gratuit et sans engagement, en général dans la journée. Pour les gros travaux, je fais le prix sur mesure.</p></div></li>
+        <li class="etape apparait"><span class="num">03</span><div><h3>Vous payez une fois satisfait</h3><p>Le prix annoncé, rien de plus, une fois le travail terminé et validé ensemble.</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- RÉALISATIONS (s'affiche seulement si tu ajoutes des photos) -->
+  <section id="realisations" class="cache">
+    <div class="conteneur">
+      <div class="entete-section apparait">
+        <div><div class="surtitre">Réalisations</div><h2>Avant, <em>après.</em></h2></div>
+        <p>Quelques travaux récents, en photos.</p>
+      </div>
+      <div class="galerie" id="galerie"></div>
+    </div>
+  </section>
+
+  <!-- AVIS (s'affiche seulement si tu ajoutes des avis) -->
+  <section id="avis" class="cache sans-haut">
+    <div class="conteneur">
+      <div class="entete-section apparait">
+        <div><div class="surtitre">Avis</div><h2>Ils m'ont fait <em>confiance.</em></h2></div>
+      </div>
+      <div class="avis-grille" id="liste-avis"></div>
+    </div>
+  </section>
+
+  <!-- ENGAGEMENTS -->
+  <section id="engagements">
+    <div class="conteneur">
+      <div class="entete-section apparait">
+        <div><div class="surtitre">Engagements</div><h2>Ce que vous pouvez <em>attendre de moi.</em></h2></div>
+      </div>
+      <div class="engagements">
+        <div class="engagement apparait"><svg class="ico"><use href="#i-horloge"/></svg><h3>Ponctuel</h3><p>J'arrive à l'heure prévue. En cas d'imprévu, je vous préviens à l'avance.</p></div>
+        <div class="engagement apparait"><svg class="ico"><use href="#i-eclair"/></svg><h3>Efficace</h3><p>Payé à la tâche, pas à l'heure : je ne traîne pas, le travail est fait vite et bien.</p></div>
+        <div class="engagement apparait"><svg class="ico"><use href="#i-etincelle"/></svg><h3>Soigneux</h3><p>Je respecte votre maison et votre jardin, et je laisse tout propre en partant.</p></div>
+        <div class="engagement apparait"><svg class="ico"><use href="#i-bouclier"/></svg><h3>Transparent</h3><p>Un prix clair dès le départ, pas de frais cachés, pas de mauvaise surprise.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="faq-section">
+    <div class="conteneur faq-grille">
+      <div class="aside apparait">
+        <div class="surtitre">Questions</div>
+        <h2>Questions <em>fréquentes.</em></h2>
+        <p>Vous ne trouvez pas votre réponse ? Écrivez-moi, je réponds rapidement.</p>
+        <a href="#contact" class="btn btn-primaire">Me contacter <svg class="ico fleche"><use href="#i-fleche"/></svg></a>
+      </div>
+      <div class="faq-liste apparait">
+        <details><summary>Comment est calculé le prix ?<span class="plus"><svg class="ico"><use href="#i-plus"/></svg></span></summary><p>Je fixe un prix pour la tâche entière, pas à l'heure. Vous me décrivez le travail (une photo aide beaucoup), je vous donne le prix, et c'est ce prix-là que vous payez à la fin, peu importe le temps que j'y passe.</p></details>
+        <details><summary>Et si le travail est bien plus long que prévu ?<span class="plus"><svg class="ico"><use href="#i-plus"/></svg></span></summary><p>Le prix fixe couvre le travail tel que vous me l'avez décrit. Si sur place le chantier s'avère nettement plus gros (surface plus grande, souches cachées, encombrants en plus…), je m'arrête et je vous préviens avant de continuer. Le temps supplémentaire est alors compté <span data-config="tarifTempsEnPlus"></span> €/h, uniquement si vous êtes d'accord. Sinon, je termine ce qui était prévu au prix annoncé.</p></details>
+        <details><summary>Dans quelle zone intervenez-vous ?<span class="plus"><svg class="ico"><use href="#i-plus"/></svg></span></summary><p>J'interviens à <span data-config="ville"></span> et dans un rayon d'environ <span data-config="rayon"></span> autour.</p></details>
+        <details><summary>Quand êtes-vous disponible ?<span class="plus"><svg class="ico"><use href="#i-plus"/></svg></span></summary><p><span data-config="disponibilites"></span>. Contactez-moi pour trouver le créneau qui vous arrange.</p></details>
+        <details><summary>Y a-t-il des frais de déplacement ?<span class="plus"><svg class="ico"><use href="#i-plus"/></svg></span></summary><p>Rien à <span data-config="ville"></span>. Au-delà, un petit forfait selon la distance, déjà compris dans le prix du calculateur. Pour les courses, la distance est comptée dans le prix de la course.</p></details>
+        <details><summary>Comment se passe la garde de vos animaux ?<span class="plus"><svg class="ico"><use href="#i-plus"/></svg></span></summary><p>Je passe chez vous pour nourrir, changer l'eau et la litière, jouer et sortir le chien, une ou plusieurs fois selon vos besoins. On se rencontre avant la première garde pour que je fasse connaissance avec vos animaux et que vous me montriez tout.</p></details>
+        <details><summary>Dois-je fournir le matériel ?<span class="plus"><svg class="ico"><use href="#i-plus"/></svg></span></summary><p>Ça dépend du travail. Si vous avez déjà le matériel (tondeuse, taille-haie…), je peux l'utiliser. Sinon, précisez-le dans votre demande et on s'organise.</p></details>
+        <details><summary>Que faites-vous des déchets verts ?<span class="plus"><svg class="ico"><use href="#i-plus"/></svg></span></summary><p>Je peux les mettre en sacs, les laisser à l'endroit de votre choix, ou les emmener à la déchetterie. On le prévoit ensemble au moment du prix.</p></details>
+        <details><summary>Comment se passe le paiement ?<span class="plus"><svg class="ico"><use href="#i-plus"/></svg></span></summary><p>Vous payez une fois le travail terminé et validé, en espèces, par virement ou par application de paiement.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="conteneur">
+      <div class="contact-carte apparait">
+        <div class="contact-info">
+          <div class="surtitre">Contact</div>
+          <h2>Parlons de votre projet.</h2>
+          <p>Le plus rapide : un appel ou un message. Je vous réponds en général dans la journée.</p>
+          <div class="contact-liens">
+            <a href="#" data-lien="tel"><span class="rond"><svg class="ico"><use href="#i-tel"/></svg></span><span><small>Appeler</small><strong data-config="telephone"></strong></span></a>
+            <a href="#" data-lien="whatsapp" target="_blank" rel="noopener"><span class="rond"><svg class="ico"><use href="#i-bulle"/></svg></span><span><small>WhatsApp</small><strong>Envoyer un message</strong></span></a>
+            <a href="#" data-lien="sms"><span class="rond"><svg class="ico"><use href="#i-sms"/></svg></span><span><small>SMS</small><strong>Envoyer un SMS</strong></span></a>
+            <a href="#" data-lien="email"><span class="rond"><svg class="ico"><use href="#i-mail"/></svg></span><span><small>E-mail</small><strong data-config="email"></strong></span></a>
+          </div>
+          <div class="contact-zone">
+            <span><svg class="ico"><use href="#i-lieu"/></svg><span><span data-config="ville"></span> et <span data-config="rayon"></span> autour</span></span>
+            <span><svg class="ico"><use href="#i-calendrier"/></svg><span data-config="disponibilites"></span></span>
+          </div>
+        </div>
+
+        <form id="formulaire" name="demande" method="POST" action="https://coupdemain-saint-ouen.netlify.app/" novalidate>
+          <input type="hidden" name="form-name" value="demande">
+          <p class="cache"><label>Ne pas remplir<input name="champ-robot" tabindex="-1" autocomplete="off"></label></p>
+          <h3>Calculez votre prix</h3>
+          <p class="sous">Choisissez le service, répondez à une ou deux questions : le prix s'affiche tout de suite.</p>
+          <label>Service<select name="service" id="choix-service"></select></label>
+          <div class="calcul" id="calcul"></div>
+          <div class="resultat" id="resultat" aria-live="polite">
+            <div><small id="resultat-titre">Prix estimé</small><strong id="resultat-prix">–</strong></div>
+            <p id="resultat-note"></p>
+          </div>
+          <input type="hidden" name="estimation" id="champ-estimation">
+          <input type="hidden" name="details" id="champ-details">
+
+          <div class="separateur"><span>Vos coordonnées</span></div>
+          <div class="ligne">
+            <label>Nom<input name="nom" required autocomplete="name" placeholder="Mme Martin"></label>
+            <label>Téléphone<input name="tel" type="tel" required autocomplete="tel" placeholder="06 12 34 56 78"></label>
+          </div>
+          <div class="ligne">
+            <label><span>E-mail <span class="facultatif">(facultatif)</span></span><input name="email" type="email" autocomplete="email" placeholder="vous@exemple.fr"></label>
+            <label>Ville ou quartier<input name="lieu" autocomplete="address-level2" placeholder="Centre-bourg"></label>
+          </div>
+          <label><span>Précisions <span class="facultatif">(facultatif)</span></span><textarea name="message" placeholder="Ex. : samedi matin si possible, portail sur le côté de la maison."></textarea></label>
+          <div class="boutons-form">
+            <button type="submit" class="btn btn-primaire" data-envoi="site" id="bouton-envoi">Envoyer ma demande <svg class="ico fleche"><use href="#i-fleche"/></svg></button>
+            <button type="submit" class="btn btn-ligne" data-envoi="whatsapp"><svg class="ico"><use href="#i-bulle"/></svg>Plutôt par WhatsApp</button>
+          </div>
+          <div class="confirmation" id="confirmation"></div>
+          <p class="mention"><svg class="ico"><use href="#i-bouclier"/></svg>Vos informations servent uniquement à vous répondre.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="conteneur">
+    <div class="pied-grille">
+      <div>
+        <a href="#" class="logo"><span class="logo-marque"><svg viewBox="0 0 24 24"><path d="M6 19c0-7.5 5-12 14-13-1 9-5.5 14-13 14" fill="#e3a948"/></svg></span><span data-config="nomService"></span></a>
+        <p>Jardin, nettoyage et petits travaux à <span data-config="ville"></span> et alentours. Prix fixe annoncé avant de commencer.</p>
+      </div>
+      <div>
+        <h4>Navigation</h4>
+        <ul><li><a href="#services">Services</a></li><li><a href="#prix">Prix fixe</a></li><li><a href="#faq">Questions</a></li><li><a href="#contact">Contact</a></li></ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul><li><a href="#" data-lien="tel" data-config="telephone"></a></li><li><a href="#" data-lien="email" data-config="email"></a></li><li><span data-config="prenom"></span></li></ul>
+      </div>
+    </div>
+    <div class="pied-bas">
+      <span>© <span id="annee"></span> <span data-config="nomService"></span> · <span data-config="prenom"></span></span>
+      <span><span id="siret"></span> <a href="admin.html" class="lien-admin">Espace admin</a></span>
+    </div>
+  </div>
+</footer>
+
+<div class="barre-mobile" id="barre-mobile">
+  <a href="#" class="btn btn-ligne" data-lien="tel"><svg class="ico"><use href="#i-tel"/></svg>Appeler</a>
+  <a href="#contact" class="btn btn-primaire">Demander mon prix</a>
+</div>
+
+<script src="site.js" defer></script>
+</body>
+</html>
